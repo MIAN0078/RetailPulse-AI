@@ -1,0 +1,22 @@
+{
+    "model_name": "Gradient Boosting",
+    "classification_threshold": 0.45,
+    "features": [
+        "Recency",
+        "Frequency",
+        "Monetary",
+        "TotalQuantity"
+    ],
+    "target": "Churn",
+    "target_mapping": {
+        "0": "Active",
+        "1": "Churned"
+    },
+    "snapshot_date": "2011-06-30",
+    "prediction_window": "2011-07-01 to 2011-09-28",
+    "test_accuracy": 0.7492566897918731,
+    "test_churn_precision": 0.743801652892562,
+    "test_churn_recall": 0.9459459459459459,
+    "test_churn_f1": 0.8327825512227363,
+    "test_roc_auc": 0.8021520062336389
+}

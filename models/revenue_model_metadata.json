@@ -1,0 +1,36 @@
+{
+    "model_name": "Tuned Random Forest",
+    "feature_columns": [
+        "Day",
+        "Month",
+        "Quarter",
+        "DayOfWeek",
+        "IsWeekend",
+        "Lag_1",
+        "Lag_7",
+        "Lag_14",
+        "Lag_28",
+        "Rolling_Mean_7",
+        "Rolling_Mean_28"
+    ],
+    "lookback_features": [
+        "Lag_1",
+        "Lag_7",
+        "Lag_14",
+        "Lag_28",
+        "Rolling_Mean_7",
+        "Rolling_Mean_28"
+    ],
+    "best_parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "n_estimators": 200
+    },
+    "test_metrics": {
+        "MAE": 10147.48,
+        "RMSE": 17878.37,
+        "R2": 0.4441
+    },
+    "forecast_type": "Daily rolling one-step-ahead forecast",
+    "revenue_definition": "Eligible identified-customer transaction revenue from positive quantity and positive price records"
+}

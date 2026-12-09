@@ -1,0 +1,20 @@
+{
+    "model_name": "KMeans",
+    "n_clusters": 3,
+    "random_state": 42,
+    "total_customers": 5878,
+    "features": [
+        "Recency",
+        "Frequency",
+        "Monetary"
+    ],
+    "transformation": {
+        "Frequency": "log1p",
+        "Monetary": "log1p"
+    },
+    "segment_names": {
+        "0": "At-Risk / Inactive",
+        "1": "Champions / High-Value Loyal",
+        "2": "Regular / Developing"
+    }
+}

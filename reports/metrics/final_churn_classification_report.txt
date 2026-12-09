@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      Active       0.78      0.37      0.50       343
+     Churned       0.74      0.95      0.83       666
+
+    accuracy                           0.75      1009
+   macro avg       0.76      0.66      0.67      1009
+weighted avg       0.76      0.75      0.72      1009
