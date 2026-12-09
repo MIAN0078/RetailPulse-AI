@@ -1,6 +1,5 @@
-streamlit==1.68.0
 fastapi
-uvicorn[standard]
+uvicorn
 sqlalchemy
 psycopg[binary]
 pandas
