@@ -1,4 +1,8 @@
 streamlit==1.68.0
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
 pandas
 numpy
 scikit-learn==1.6.1
