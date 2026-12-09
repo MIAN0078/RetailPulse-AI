@@ -60,3 +60,11 @@ app.include_router(analytics_router)
 
 from app.api.customers import router as customers_router
 app.include_router(customers_router)
+
+# Initialize persistent database tables on application startup.
+from app.database.connection import Base, engine
+from app.database import models as database_models
+
+@app.on_event("startup")
+def initialize_database():
+    Base.metadata.create_all(bind=engine)

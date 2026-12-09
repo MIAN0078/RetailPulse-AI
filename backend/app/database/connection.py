@@ -1,12 +1,23 @@
-
 import os
+from pathlib import Path
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
+BASE_DIR = Path(__file__).resolve().parents[3]
+DEFAULT_DB_PATH = BASE_DIR / "backend" / "retailpulse.db"
+
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "sqlite:////content/RetailPulse_AI/backend/retailpulse.db"
+    f"sqlite:///{DEFAULT_DB_PATH}"
 )
+
+# Normalize Render PostgreSQL connection URLs for SQLAlchemy.
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace(
+        "postgres://",
+        "postgresql://",
+        1
+    )
 
 connect_args = (
     {"check_same_thread": False}
