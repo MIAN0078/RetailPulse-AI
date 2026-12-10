@@ -1349,3 +1349,169 @@ button, input { font: inherit; }
     grid-template-columns: 1fr;
   }
 }
+
+
+
+/* ================= SETTINGS MODULE ================= */
+
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.settings-eyebrow {
+  color: #818cf8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.settings-heading h2 {
+  margin: 8px 0;
+}
+
+.settings-heading p,
+.settings-panel-title p {
+  color: #8795aa;
+  font-size: 12px;
+  margin: 0;
+}
+
+.settings-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.settings-refresh:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.settings-spin {
+  animation: settings-rotate 1s linear infinite;
+}
+
+@keyframes settings-rotate {
+  to { transform: rotate(360deg); }
+}
+
+.settings-panel {
+  padding: 22px;
+  border: 1px solid var(--border, #27364c);
+  border-radius: 12px;
+  background: var(--surface, #172438);
+}
+
+.settings-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #a99cff;
+}
+
+.settings-panel-title h3 {
+  margin: 0 0 5px;
+  color: var(--text-primary, #edf1fa);
+  font-size: 14px;
+}
+
+.settings-status-row,
+.settings-detail-row,
+.settings-model-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border, #27364c);
+  font-size: 12px;
+}
+
+.settings-status-row p {
+  color: #8795aa;
+  margin: 6px 0 0;
+  font-size: 11px;
+}
+
+.settings-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.settings-status.online {
+  color: #22c55e;
+}
+
+.settings-status.offline {
+  color: #ef4444;
+}
+
+.settings-detail-row span,
+.settings-model-row span {
+  color: #9aa8bd;
+}
+
+.settings-model-row strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.settings-error {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #7f1d1d30;
+  color: #fca5a5;
+  font-size: 12px;
+}
+
+.settings-muted,
+.settings-footnote {
+  color: #8795aa;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.settings-footnote {
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .settings-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-status-row,
+  .settings-detail-row,
+  .settings-model-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .settings-model-row strong {
+    text-align: left;
+  }
+}
